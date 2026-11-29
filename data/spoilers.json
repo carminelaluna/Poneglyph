@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T11:21:19.483Z",
+  "generatedAt": "2026-11-29T13:26:33.957Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -7,25 +7,32 @@
     "category": "Card Leaks"
   },
   "counts": {
-    "sets": 3,
-    "cards": 9,
-    "named": 8,
+    "sets": 4,
+    "cards": 14,
+    "named": 13,
     "articles": 1
   },
-  "durationMs": 8148,
+  "durationMs": 1729,
   "sets": [
     {
       "set": "ST37",
       "code": "ST-37",
       "release": null,
       "kind": "Starter deck",
-      "revealed": 4,
+      "revealed": 6,
       "cards": [
         {
           "id": "ST37-001",
           "name": "Monkey D. Luffy",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/ST37-001.webp",
           "text": "Red / Blue Leader ( ) L 3 Life / 5000 Power (Strike) Alabasta / Straw Hat Crew Under the rules of this game, you may only include {Alabasta} type cards in your deck. [When Attacking] Draw 2 cards. Then, at the end of your turn, trash cards from your hand until you have 7 cards in your hand."
+        },
+        {
+          "id": "ST37-005",
+          "name": "Nami 1 Cost / 1000 Power",
+          "image": null,
+          "thumb": "ST37-005.webp",
+          "text": "Red Character ( ) [+2000 Counter] {Alabasta / Straw Hat Crew} [Activate Main] You may trash this Character: If your Leader has the type {Alabasta}, give up to 1 of your opponent's Characters -2000 Power during this turn."
         },
         {
           "id": "ST37-006",
@@ -38,6 +45,13 @@
           "name": "SR",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/ST37-007.jpeg",
           "text": "Red Character SR 7 Cost / 9000 Power (Strike) Straw Hat Crew / Alabasta [Rush] [Activate Main] [Once Per Turn] You may trash 1 card from your hand: Negate the effects of up to 1 of your opponent's Characters with 10000 power or less during this turn"
+        },
+        {
+          "id": "ST37-013",
+          "name": "Nefertari Vivi & Karoo 3 Cost / 0 Power",
+          "image": null,
+          "thumb": "ST37-013.webp",
+          "text": "Blue Character (SR) [+1000 Counter] {Animal / Alabasta} [On K.O.] Play up to 1 Character card with a cost of 5 or less from your hand. [Activate Main][Once Per Turn] You may trash 1 card from your hand: Give up to 1 rested DON!! cards to 1 of your Leader or Characters. Then, if your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand."
         },
         {
           "id": "ST37-015",
@@ -60,13 +74,20 @@
       "code": "ST-38",
       "release": null,
       "kind": "Starter deck",
-      "revealed": 4,
+      "revealed": 6,
       "cards": [
         {
           "id": "ST38-001",
           "name": "Mr. 0 (Crocodile)",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/ST38-001.webp",
           "text": "Blue / Black Leader ( ) L 4 Life / 5000 Power (Special) Seven Warlords of the Sea / Baroque Works [When Attacking] You may trash 1 card from your hand: Draw 1 card. [Activate:Main] [Once Per Turn] You may K.O. 1 of your Characters with a type including ”Baroque Works” and a base cost of 3 or more: Draw 1 card."
+        },
+        {
+          "id": "ST38-003",
+          "name": "Ms. All Sunday",
+          "image": null,
+          "thumb": "ST38-003.webp",
+          "text": "Blue Character 5 Cost / 6000 Power (Strike) Baroque Works [On Play] Your opponent trashes 1 card from their hand. [On K.O.] Play up to 1 Character card with a type including “Baroque Works” and a cost of 5 or less other than [Ms. All Sunday] from your hand. Then, give up to 1 of your opponent’s Characters -2000 power during this turn."
         },
         {
           "id": "ST38-004",
@@ -79,6 +100,13 @@
           "name": "SR The Seven Warlords",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/st38-008.jpeg",
           "text": "Black Character SR The Seven Warlords of the Sea / Baroque Works [On Play] [On K.O] Choose one: • Play up to 1 Character card with a type including ”Baroque Works” and a cost of 5 or less from your trash. • K.O. up to 1 of your opponent’s Characters with a cost of 5 or less."
+        },
+        {
+          "id": "ST38-011",
+          "name": "Mr. 3 (Galdino)",
+          "image": null,
+          "thumb": "ST38-011.webp",
+          "text": "Black Character 3 Cost / 2000 Power (Special) Baroque Works Counter +2000 [On Play] Draw 1 card and trash 1 card from your hand. [On K.O.] K.O. up to 1 of your opponent’s Characters with a cost of 2 or less."
         },
         {
           "id": "ST38-015",
@@ -95,6 +123,24 @@
         }
       ],
       "lastCoverage": "2026-11-25T08:18:13"
+    },
+    {
+      "set": "EB06",
+      "code": "EB-06",
+      "release": null,
+      "kind": "Extra booster",
+      "revealed": 1,
+      "cards": [
+        {
+          "id": "EB06-001",
+          "name": "Monkey.D.Luffy",
+          "image": null,
+          "thumb": "EB06-001.webp",
+          "text": "Red Black Leader 4 Life (Strike) East Blue / Straw Hat Crew [Activate: Main] You may rest 1 of your DON!! cards: If you have 5 Characters with both the {East Blue} and {Straw Hat Crew} types and different card names, all of your Characters’ base power becomes the same as your opponent's Leader's power during this turn."
+        }
+      ],
+      "articles": [],
+      "lastCoverage": null
     },
     {
       "set": "FBD0",
