@@ -1,7 +1,7 @@
 {
   "site": "Poneglyph",
   "language": "english",
-  "generatedAt": "2026-11-30T17:24:06.174Z",
+  "generatedAt": "2026-12-01T07:54:15.441Z",
   "upstreamBuiltAt": "2026-11-27T10:13:07.000Z",
   "counts": {
     "cards": 2969,
@@ -44,5 +44,5 @@
       "role": "prices & set names"
     }
   ],
-  "durationMs": 21860
+  "durationMs": 26274
 }
