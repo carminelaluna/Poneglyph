@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:27:42.193Z",
+  "generatedAt": "2026-12-01T06:54:39.763Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 4,
-    "cards": 15,
-    "named": 14,
+    "cards": 16,
+    "named": 15,
     "articles": 2
   },
-  "durationMs": 11244,
+  "durationMs": 8466,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 2,
+      "revealed": 3,
       "cards": [
         {
           "id": "EB06-001",
@@ -32,6 +32,13 @@
           "name": "Leader's power during this turn. Yasopp",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-007.jpg",
           "text": "Red Character C"
+        },
+        {
+          "id": "EB06-017",
+          "name": "Makino",
+          "image": null,
+          "thumb": "EB06-017.webp",
+          "text": "Green Character C"
         }
       ],
       "articles": [
@@ -181,7 +188,7 @@
       "set": "EB05",
       "code": "EB-05",
       "lastCoverage": "2026-08-23T08:36:00",
-      "name": "ONE PIECE HEROINES EDITION vol.2",
+      "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
       "cards": 61,
       "slug": "eb-05"
     },
@@ -189,7 +196,7 @@
       "set": "OP17",
       "code": "OP-17",
       "lastCoverage": "2026-06-18T14:58:21",
-      "name": "THE WORLD’S STRONGEST WARRIORS",
+      "name": "The World's Strongest Warriors",
       "cards": 119,
       "slug": "op-17"
     },
