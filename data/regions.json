@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:26:20.009Z",
+  "generatedAt": "2026-12-01T23:10:05.434Z",
   "releases": [
     {
       "code": "OP-18",
@@ -281,8 +281,8 @@
     {
       "id": "EN",
       "label": "English",
-      "decks": 67686,
-      "recent": 3971,
+      "decks": 67688,
+      "recent": 3973,
       "archived": 63715,
       "fieldDecks": 61662,
       "sampling": "mixed",
@@ -299,14 +299,14 @@
     {
       "id": "JP",
       "label": "Japanese",
-      "decks": 6385,
-      "recent": 476,
-      "archived": 5909,
+      "decks": 6395,
+      "recent": 483,
+      "archived": 5912,
       "fieldDecks": 0,
       "sampling": "winners",
       "window": {
         "from": "2022-07-09",
-        "to": "2026-11-29"
+        "to": "2026-11-30"
       },
       "eras": 48,
       "sources": [
