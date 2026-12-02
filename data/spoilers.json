@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:54:39.763Z",
+  "generatedAt": "2026-12-02T05:48:45.197Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 4,
-    "cards": 16,
-    "named": 15,
+    "cards": 17,
+    "named": 16,
     "articles": 2
   },
-  "durationMs": 8466,
+  "durationMs": 1817,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 3,
+      "revealed": 4,
       "cards": [
         {
           "id": "EB06-001",
@@ -39,6 +39,13 @@
           "image": null,
           "thumb": "EB06-017.webp",
           "text": "Green Character C"
+        },
+        {
+          "id": "EB06-024",
+          "name": "Buggy",
+          "image": null,
+          "thumb": "EB06-024.webp",
+          "text": "Blue Character C"
         }
       ],
       "articles": [
