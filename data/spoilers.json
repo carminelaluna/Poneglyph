@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:51:11.997Z",
+  "generatedAt": "2026-12-04T17:01:41.137Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,11 +8,11 @@
   },
   "counts": {
     "sets": 4,
-    "cards": 19,
-    "named": 18,
+    "cards": 20,
+    "named": 19,
     "articles": 2
   },
-  "durationMs": 10800,
+  "durationMs": 9336,
   "sets": [
     {
       "set": "EB06",
@@ -129,7 +129,7 @@
       "code": "ST-38",
       "release": null,
       "kind": "Starter deck",
-      "revealed": 6,
+      "revealed": 7,
       "cards": [
         {
           "id": "ST38-001",
@@ -148,6 +148,13 @@
           "name": "C Baroque Works",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/st38-004.jpeg",
           "text": "Blue Character C Baroque Works Counter +1000 [On Play] [On K.O] Return up to 1 Character with a cost of 2 or less to its owner’s hand."
+        },
+        {
+          "id": "ST38-005",
+          "name": "Miss Doublefinger (Zala)",
+          "image": null,
+          "thumb": "ST38-005.webp",
+          "text": "Blue Character"
         },
         {
           "id": "ST38-008",
