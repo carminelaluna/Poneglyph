@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:45:27.876Z",
+  "generatedAt": "2026-12-05T20:22:03.858Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -12,7 +12,7 @@
     "named": 28,
     "articles": 2
   },
-  "durationMs": 1644,
+  "durationMs": 9956,
   "sets": [
     {
       "set": "EB06",
@@ -271,7 +271,7 @@
       "set": "OP18",
       "code": "OP-18",
       "lastCoverage": "2026-08-23T08:49:21",
-      "name": "THE DOMINANCE OF GOD",
+      "name": "The Dominance of God",
       "cards": 119,
       "slug": "op-18"
     },
