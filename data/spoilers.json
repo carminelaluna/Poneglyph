@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:22:03.858Z",
+  "generatedAt": "2026-12-06T07:21:24.562Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -12,7 +12,7 @@
     "named": 28,
     "articles": 2
   },
-  "durationMs": 9956,
+  "durationMs": 9989,
   "sets": [
     {
       "set": "EB06",
@@ -30,28 +30,25 @@
         {
           "id": "EB06-003",
           "name": "Shanks",
-          "image": null,
-          "thumb": "EB06-003.webp",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-003.jpg",
           "text": "Red Character SR 7 Cost / 8000 Power (Slash) East Blue / Red-Haired Pirates [On Play] If your Leader has the {Red-Haired Pirates} type, play up to 1 Character card with the {Red-Haired Pirates} and 7000 power from your hand. [On Your Opponent's Attack] You may trash 2 card from your hand: The base power of your Leader becomes 7000 during this turn."
         },
         {
           "id": "EB06-007",
-          "name": "Leader's power during this turn. Yasopp",
+          "name": "Shanks SR East Blue Yasopp",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-007.jpg",
           "text": "Red Character C"
         },
         {
           "id": "EB06-009",
-          "name": "Roronoa Zoro",
-          "image": null,
-          "thumb": "EB06-009.webp",
+          "name": "SR Red Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-009.jpg",
           "text": "Red Character SR 2 Cost / 1000 Power (Slash) East Blue / Straw Hat Crew Counter +1000 [Once Per Turn] If your Character would be removed from the field by your opponent's effect, you may trash 2 card from your hand instead. [On Play] You may trash 2 Character cards with 2000 power or less from your hand: If your Leader has the {Straw Hat Crew} type, draw 4 cards."
         },
         {
           "id": "EB06-016",
-          "name": "Kuro",
-          "image": null,
-          "thumb": "EB06-016.webp",
+          "name": "SR Green Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-016.jpg",
           "text": "Green Character SR 5 Cost / 6000 Power (Slash) East Blue / Black Cat Pirates Counter +1000 [End of Your Turn] Set up to 1 of your Characters with the {East Blue} type as active. [Activate: Main][Once Per Turn] You may give 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters: Set up to 1 of your DON!! cards as active."
         },
         {
@@ -63,9 +60,8 @@
         },
         {
           "id": "EB06-022",
-          "name": "Arlong",
-          "image": null,
-          "thumb": "EB06-022.webp",
+          "name": "SR Blue Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-022.jpg",
           "text": "Blue Character SR 7 Cost / 8000 Power (Slash) Fish-Man / East Blue / Arlong Pirates If your Leader has the {Fish-Man} type, this Character gains <Rush>. [On Play] Draw 3 cards and play up to 1 {Fish-Man} type Character card with a cost of 1 from your hand."
         },
         {
@@ -98,9 +94,8 @@
         },
         {
           "id": "EB06-045",
-          "name": "Nami",
-          "image": null,
-          "thumb": "EB06-045.webp",
+          "name": "SR Black Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-045.jpg",
           "text": "Black Character SR 5 Cost / 1000 Power (Wisdom) East Blue / Straw Hat Crew Counter +1000 [On Play] If your leader has the {Straw Hat Crew} type, choose one of the following: - Play up to two characters with 1000 power or less, other than {Nami} from your trash. - Add up to 3 characters with a cost of 4 or less from your trash to your hand."
         },
         {
@@ -112,16 +107,14 @@
         },
         {
           "id": "EB06-055",
-          "name": "Dracule Mihawk",
-          "image": null,
-          "thumb": "EB06-055.webp",
+          "name": "SR Yellow Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-055.jpg",
           "text": "Yellow Character SR 7 Cost / 8000 Power (Slash) East Blue / Seven Warlords of The Sea [On play] You may reveal 3 cards with a <Trigger> from your hand: Draw 3 Cards. <Trigger> K.O. up to one of your opponents characters with a cost of 7 or less and the {Slash} attribute or up to one character with a cost of 5 or less."
         },
         {
           "id": "EB06-058",
-          "name": "Monkey D. Dragon",
-          "image": null,
-          "thumb": "EB06-058.webp",
+          "name": "SR Yellow Character",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-058.jpg",
           "text": "Yellow Character SR 9 Cost / 11000 Power (Special East Blue / Revolutionary Army <Rush: Character> [On play] If your leader is {Monkey D. Luffy} or has the {Revolutionary Army} type, give up to 3 rested DON!! to your leader, then trash up to 1 card from the top of your opponent's life cards."
         }
       ],
