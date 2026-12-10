@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:34:39.073Z",
+  "generatedAt": "2026-12-10T20:12:33.106Z",
   "releases": [
     {
       "code": "OP-18",
@@ -299,14 +299,14 @@
     {
       "id": "JP",
       "label": "Japanese",
-      "decks": 6443,
-      "recent": 479,
-      "archived": 5964,
+      "decks": 6451,
+      "recent": 474,
+      "archived": 5977,
       "fieldDecks": 0,
       "sampling": "winners",
       "window": {
         "from": "2022-07-09",
-        "to": "2026-12-06"
+        "to": "2026-12-09"
       },
       "eras": 48,
       "sources": [
