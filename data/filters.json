@@ -2,7 +2,7 @@
   "colors": [
     {
       "value": "Red",
-      "count": 534
+      "count": 545
     },
     {
       "value": "Green",
@@ -10,7 +10,7 @@
     },
     {
       "value": "Blue",
-      "count": 516
+      "count": 532
     },
     {
       "value": "Purple",
@@ -18,7 +18,7 @@
     },
     {
       "value": "Black",
-      "count": 491
+      "count": 501
     },
     {
       "value": "Yellow",
@@ -28,15 +28,15 @@
   "categories": [
     {
       "value": "Character",
-      "count": 2329
+      "count": 2356
     },
     {
       "value": "Event",
-      "count": 438
+      "count": 444
     },
     {
       "value": "Leader",
-      "count": 149
+      "count": 151
     },
     {
       "value": "Stage",
@@ -46,7 +46,7 @@
   "rarities": [
     {
       "value": "Common",
-      "count": 1236
+      "count": 1264
     },
     {
       "value": "Rare",
@@ -58,15 +58,15 @@
     },
     {
       "value": "Super Rare",
-      "count": 305
+      "count": 309
     },
     {
       "value": "Leader",
-      "count": 146
+      "count": 148
     },
     {
       "value": "Promo",
-      "count": 109
+      "count": 110
     },
     {
       "value": "Secret Rare",
@@ -76,23 +76,23 @@
   "attributes": [
     {
       "value": "Strike",
-      "count": 708
+      "count": 720
     },
     {
       "value": "Slash",
-      "count": 661
+      "count": 669
     },
     {
       "value": "Special",
-      "count": 649
+      "count": 655
     },
     {
       "value": "Wisdom",
-      "count": 343
+      "count": 345
     },
     {
       "value": "Ranged",
-      "count": 141
+      "count": 143
     },
     {
       "value": "Unknown",
@@ -102,35 +102,35 @@
   "costs": [
     {
       "value": 1,
-      "count": 566
+      "count": 574
     },
     {
       "value": 2,
-      "count": 445
+      "count": 449
     },
     {
       "value": 3,
-      "count": 459
+      "count": 462
     },
     {
       "value": 4,
-      "count": 470
+      "count": 476
     },
     {
       "value": 5,
-      "count": 376
+      "count": 382
     },
     {
       "value": 6,
-      "count": 203
+      "count": 206
     },
     {
       "value": 7,
-      "count": 127
+      "count": 129
     },
     {
       "value": 8,
-      "count": 73
+      "count": 74
     },
     {
       "value": 9,
@@ -148,11 +148,11 @@
     },
     {
       "value": 3,
-      "count": 3
+      "count": 4
     },
     {
       "value": 4,
-      "count": 66
+      "count": 67
     },
     {
       "value": 5,
@@ -166,39 +166,39 @@
   "powers": [
     {
       "value": 1000,
-      "count": 122
+      "count": 125
     },
     {
       "value": 2000,
-      "count": 280
+      "count": 285
     },
     {
       "value": 3000,
-      "count": 229
+      "count": 231
     },
     {
       "value": 4000,
-      "count": 273
+      "count": 274
     },
     {
       "value": 5000,
-      "count": 537
+      "count": 541
     },
     {
       "value": 6000,
-      "count": 389
+      "count": 397
     },
     {
       "value": 7000,
-      "count": 216
+      "count": 218
     },
     {
       "value": 8000,
-      "count": 121
+      "count": 123
     },
     {
       "value": 9000,
-      "count": 53
+      "count": 54
     },
     {
       "value": 10000,
@@ -220,49 +220,49 @@
   "counters": [
     {
       "value": 1000,
-      "count": 1402
+      "count": 1414
     },
     {
       "value": 2000,
-      "count": 413
+      "count": 420
     }
   ],
   "keywords": [
     {
       "value": "On Play",
-      "count": 1011
+      "count": 1021
     },
     {
       "value": "Activate: Main",
-      "count": 398
+      "count": 403
     },
     {
       "value": "Blocker",
-      "count": 391
+      "count": 396
     },
     {
       "value": "Once Per Turn",
-      "count": 336
+      "count": 341
     },
     {
       "value": "Main",
-      "count": 308
+      "count": 313
     },
     {
       "value": "When Attacking",
-      "count": 266
+      "count": 268
     },
     {
       "value": "Counter",
-      "count": 217
-    },
-    {
-      "value": "DON!! x1",
-      "count": 184
+      "count": 221
     },
     {
       "value": "On K.O.",
-      "count": 182
+      "count": 194
+    },
+    {
+      "value": "DON!! x1",
+      "count": 185
     },
     {
       "value": "DON!! -1",
@@ -274,7 +274,7 @@
     },
     {
       "value": "Rush",
-      "count": 108
+      "count": 111
     },
     {
       "value": "Opponent's Turn",
@@ -282,7 +282,7 @@
     },
     {
       "value": "On Your Opponent's Attack",
-      "count": 64
+      "count": 65
     },
     {
       "value": "End of Your Turn",
@@ -416,11 +416,11 @@
   "types": [
     {
       "value": "Straw Hat Crew",
-      "count": 456
+      "count": 467
     },
     {
       "value": "Navy",
-      "count": 251
+      "count": 252
     },
     {
       "value": "Supernovas",
@@ -431,12 +431,12 @@
       "count": 160
     },
     {
-      "value": "Whitebeard Pirates",
-      "count": 145
+      "value": "The Seven Warlords of the Sea",
+      "count": 149
     },
     {
-      "value": "The Seven Warlords of the Sea",
-      "count": 144
+      "value": "Whitebeard Pirates",
+      "count": 146
     },
     {
       "value": "Dressrosa",
@@ -472,7 +472,7 @@
     },
     {
       "value": "Animal",
-      "count": 102
+      "count": 105
     },
     {
       "value": "Impel Down",
@@ -483,20 +483,20 @@
       "count": 98
     },
     {
+      "value": "Baroque Works",
+      "count": 96
+    },
+    {
       "value": "Sky Island",
       "count": 88
     },
     {
-      "value": "Egghead",
+      "value": "Alabasta",
       "count": 87
     },
     {
-      "value": "Baroque Works",
-      "count": 79
-    },
-    {
-      "value": "Alabasta",
-      "count": 69
+      "value": "Egghead",
+      "count": 87
     },
     {
       "value": "Thriller Bark Pirates",
@@ -1118,7 +1118,7 @@
     },
     {
       "value": "Starter Deck",
-      "count": 383
+      "count": 417
     },
     {
       "value": "Extra Booster",
@@ -1126,7 +1126,7 @@
     },
     {
       "value": "Promo",
-      "count": 99
+      "count": 100
     },
     {
       "value": "Premium Booster",
@@ -1140,11 +1140,11 @@
   "formats": [
     {
       "value": "Extra",
-      "count": 2969
+      "count": 3004
     },
     {
       "value": "Standard",
-      "count": 2356
+      "count": 2391
     }
   ],
   "blocks": [
@@ -1166,7 +1166,7 @@
     },
     {
       "value": 5,
-      "count": 471
+      "count": 506
     }
   ],
   "sets": [
@@ -1337,6 +1337,20 @@
       "id": "569301",
       "name": "Premium Booster - The Best",
       "group": "Premium Booster"
+    },
+    {
+      "value": "ST-38",
+      "count": 17,
+      "id": "569038",
+      "name": "Baroque Works",
+      "group": "Starter Deck"
+    },
+    {
+      "value": "ST-37",
+      "count": 17,
+      "id": "569037",
+      "name": "The Desert Princess and the Pirates",
+      "group": "Starter Deck"
     },
     {
       "value": "ST-36",
@@ -1592,7 +1606,7 @@
     },
     {
       "value": "PROMO",
-      "count": 99,
+      "count": 100,
       "id": "569901",
       "name": "Promotion card",
       "group": "Promo"

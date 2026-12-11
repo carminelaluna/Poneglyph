@@ -1,27 +1,27 @@
 {
   "site": "Poneglyph",
   "language": "english",
-  "generatedAt": "2026-12-10T21:18:44.029Z",
-  "upstreamBuiltAt": "2026-11-27T10:13:07.000Z",
+  "generatedAt": "2026-12-11T22:22:03.560Z",
+  "upstreamBuiltAt": "2026-12-11T12:13:01.000Z",
   "counts": {
-    "cards": 2969,
-    "printings": 5118,
-    "sets": 62,
-    "withEffect": 2969,
+    "cards": 3004,
+    "printings": 5153,
+    "sets": 64,
+    "withEffect": 3004,
     "withPrice": 2950,
     "traits": 174,
     "keywords": 46
   },
   "coverage": {
     "effect": 100,
-    "price": 99.4,
+    "price": 98.2,
     "block": 100
   },
   "formats": {
     "standardMinBlock": 2,
     "note": "Block 1 rotated out of Standard on 1 April 2026",
     "keptByBlockUpdate": 20,
-    "standardLegal": 2356,
+    "standardLegal": 2391,
     "extraOnly": 613
   },
   "sources": [
@@ -44,5 +44,5 @@
       "role": "prices & set names"
     }
   ],
-  "durationMs": 21900
+  "durationMs": 23355
 }

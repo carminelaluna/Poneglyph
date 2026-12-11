@@ -288,6 +288,30 @@
     "printingCount": 2
   },
   {
+    "id": "569038",
+    "code": "ST-38",
+    "name": "Baroque Works",
+    "prefix": "STARTER DECK",
+    "group": "Starter Deck",
+    "rawTitle": "STARTER DECK -Baroque Works- [ST-38]",
+    "sortKey": "4-9961",
+    "slug": "st-38",
+    "cardCount": 17,
+    "printingCount": 17
+  },
+  {
+    "id": "569037",
+    "code": "ST-37",
+    "name": "The Desert Princess and the Pirates",
+    "prefix": "STARTER DECK",
+    "group": "Starter Deck",
+    "rawTitle": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+    "sortKey": "4-9962",
+    "slug": "st-37",
+    "cardCount": 17,
+    "printingCount": 17
+  },
+  {
     "id": "569036",
     "code": "ST-36",
     "name": "YELLOW Eustass\"Captain\"Kid",
@@ -728,8 +752,8 @@
     "rawTitle": "Promotion card",
     "sortKey": "5-9000",
     "slug": "promo",
-    "cardCount": 99,
-    "printingCount": 219
+    "cardCount": 100,
+    "printingCount": 220
   },
   {
     "id": "569801",
