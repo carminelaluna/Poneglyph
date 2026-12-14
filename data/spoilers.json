@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:35:22.007Z",
+  "generatedAt": "2026-12-14T14:12:35.648Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 16,
-    "named": 15,
+    "cards": 17,
+    "named": 16,
     "articles": 1
   },
-  "durationMs": 11452,
+  "durationMs": 6755,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 15,
+      "revealed": 16,
       "cards": [
         {
           "id": "EB06-001",
@@ -38,6 +38,13 @@
           "name": "Shanks SR East Blue Yasopp",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-007.jpg",
           "text": "Red Character C"
+        },
+        {
+          "id": "EB06-008",
+          "name": "Lucky.Roux",
+          "image": null,
+          "thumb": "EB06-008.webp",
+          "text": "Red Character"
         },
         {
           "id": "EB06-009",
