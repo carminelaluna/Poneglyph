@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:12:35.648Z",
+  "generatedAt": "2026-12-15T11:30:33.590Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 17,
-    "named": 16,
+    "cards": 18,
+    "named": 17,
     "articles": 1
   },
-  "durationMs": 6755,
+  "durationMs": 6929,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 16,
+      "revealed": 17,
       "cards": [
         {
           "id": "EB06-001",
@@ -51,6 +51,13 @@
           "name": "SR Red Character",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-009.jpg",
           "text": "Red Character SR 2 Cost / 1000 Power (Slash) East Blue / Straw Hat Crew Counter +1000 [Once Per Turn] If your Character would be removed from the field by your opponent's effect, you may trash 2 card from your hand instead. [On Play] You may trash 2 Character cards with 2000 power or less from your hand: If your Leader has the {Straw Hat Crew} type, draw 4 cards."
+        },
+        {
+          "id": "EB06-013",
+          "name": "Alvida",
+          "image": null,
+          "thumb": "EB06-013.webp",
+          "text": "Green Character C"
         },
         {
           "id": "EB06-016",
