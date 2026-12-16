@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:30:33.590Z",
+  "generatedAt": "2026-12-16T17:17:13.647Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 18,
-    "named": 17,
+    "cards": 21,
+    "named": 20,
     "articles": 1
   },
-  "durationMs": 6929,
+  "durationMs": 6628,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 17,
+      "revealed": 20,
       "cards": [
         {
           "id": "EB06-001",
@@ -54,10 +54,10 @@
         },
         {
           "id": "EB06-013",
-          "name": "Alvida",
+          "name": "Adio & Divine Breath",
           "image": null,
           "thumb": "EB06-013.webp",
-          "text": "Green Character C"
+          "text": "Green Character (?) 9 Cost / 10000 Power (Special) [On Play] If your Leader has the {ODYSSEY} type, K.O. up to 1 of your opponent's rested Characters with a cost of 5 or less. Then, up to 1 of your opponent's Characters will not become active in your opponent's next Refresh Phase."
         },
         {
           "id": "EB06-016",
@@ -73,6 +73,13 @@
           "text": "Green Character C"
         },
         {
+          "id": "EB06-018",
+          "name": "Lim",
+          "image": null,
+          "thumb": "EB06-018.webp",
+          "text": "Green Character (?) 5 Cost / 3000 Power (Wisdom) ODYSSEY Counter +1000 [On Play] / [On KO] Look at 5 cards from the top of your deck; reveal up to 2 {ODYSSEY} type cards and add them to your hand. Then, place the rest at the bottom of your deck in any order. [Activate Main] [Once Per Turn] If you do not have another [Lim] Character with a base cost of 5, set up to 2 of your DON!! cards as active."
+        },
+        {
           "id": "EB06-022",
           "name": "SR Blue Character",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-022.jpg",
@@ -84,6 +91,20 @@
           "image": null,
           "thumb": "EB06-024.webp",
           "text": "Blue Character C"
+        },
+        {
+          "id": "EB06-025",
+          "name": "Hatchan",
+          "image": null,
+          "thumb": "EB06-025.webp",
+          "text": "Blue Character C"
+        },
+        {
+          "id": "EB06-027",
+          "name": "Lucy",
+          "image": null,
+          "thumb": "EB06-027.webp",
+          "text": "Blue Character (?) 6 Cost / 8000 Power (Strike) Dressrosa / Revolutionary Army <Blocker> [On Play] If your Leader has the {Dressrosa} type, activate up to 1 {Dressrosa} type Event card with a cost of 4 or less from your hand."
         },
         {
           "id": "EB06-033",
