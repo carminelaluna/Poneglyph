@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:00:06.123Z",
+  "generatedAt": "2026-12-16T15:38:19.978Z",
   "releases": [
     {
       "code": "OP-18",
@@ -281,8 +281,8 @@
     {
       "id": "EN",
       "label": "English",
-      "decks": 67883,
-      "recent": 3467,
+      "decks": 67904,
+      "recent": 3488,
       "archived": 64416,
       "fieldDecks": 61776,
       "sampling": "mixed",
