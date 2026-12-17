@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:17:13.647Z",
+  "generatedAt": "2026-12-17T05:55:49.770Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 21,
-    "named": 20,
+    "cards": 22,
+    "named": 21,
     "articles": 1
   },
-  "durationMs": 6628,
+  "durationMs": 1376,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 20,
+      "revealed": 21,
       "cards": [
         {
           "id": "EB06-001",
@@ -111,6 +111,13 @@
           "name": "Kaya & Merry",
           "image": null,
           "thumb": "EB06-033.webp",
+          "text": "Purple Character C"
+        },
+        {
+          "id": "EB06-034",
+          "name": "Crocus",
+          "image": null,
+          "thumb": "EB06-034.webp",
           "text": "Purple Character C"
         },
         {
