@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:32:30.391Z",
+  "generatedAt": "2026-12-18T18:57:41.680Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 27,
-    "named": 26,
+    "cards": 28,
+    "named": 27,
     "articles": 1
   },
-  "durationMs": 7237,
+  "durationMs": 1732,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 26,
+      "revealed": 27,
       "cards": [
         {
           "id": "EB06-001",
@@ -167,6 +167,13 @@
           "image": null,
           "thumb": "EB06-047.webp",
           "text": "Black Character R 1 Cost / 0 Power (Strike) East Blue / Windmill Village Counter +2000 [Activate: Main] You may trash this Character: Play up to 1 [Monkey.D.Luffy] with 1000 power from your trash."
+        },
+        {
+          "id": "EB06-051",
+          "name": "Going Merry",
+          "image": null,
+          "thumb": "EB06-051.webp",
+          "text": "Black Stage C 1 Cost East Blue / Straw Hat Crew [Opponent’s Turn] The base power of all of your {Straw Hat Crew} type Characters and 1000 base power become 6000. [On Play] If your Leader is [Monkey D. Luffy], draw 1 card. Then, you may trash 4 cards from the top of your deck."
         },
         {
           "id": "EB06-052",
