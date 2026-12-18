@@ -1,11 +1,11 @@
 {
   "site": "Poneglyph",
   "language": "english",
-  "generatedAt": "2026-12-18T11:35:48.182Z",
-  "upstreamBuiltAt": "2026-12-11T12:13:01.000Z",
+  "generatedAt": "2026-12-18T12:40:44.125Z",
+  "upstreamBuiltAt": "2026-12-18T12:13:46.000Z",
   "counts": {
     "cards": 3004,
-    "printings": 5153,
+    "printings": 5187,
     "sets": 64,
     "withEffect": 3004,
     "withPrice": 2950,
@@ -44,5 +44,5 @@
       "role": "prices & set names"
     }
   ],
-  "durationMs": 14305
+  "durationMs": 14881
 }
