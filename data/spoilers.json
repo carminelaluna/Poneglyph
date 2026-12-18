@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:57:41.680Z",
+  "generatedAt": "2026-12-18T21:53:14.055Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -12,7 +12,7 @@
     "named": 27,
     "articles": 1
   },
-  "durationMs": 1732,
+  "durationMs": 1893,
   "sets": [
     {
       "set": "EB06",
@@ -251,7 +251,7 @@
       "set": "OP18",
       "code": "OP-18",
       "lastCoverage": "2026-08-23T08:49:21",
-      "name": "The Dominance of God",
+      "name": "THE DOMINANCE OF GOD",
       "cards": 119,
       "slug": "op-18"
     },
@@ -259,7 +259,7 @@
       "set": "EB05",
       "code": "EB-05",
       "lastCoverage": "2026-08-23T08:36:00",
-      "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
+      "name": "ONE PIECE HEROINES EDITION vol.2",
       "cards": 61,
       "slug": "eb-05"
     },
@@ -267,7 +267,7 @@
       "set": "OP17",
       "code": "OP-17",
       "lastCoverage": "2026-06-18T14:58:21",
-      "name": "The World's Strongest Warriors",
+      "name": "THE WORLD’S STRONGEST WARRIORS",
       "cards": 119,
       "slug": "op-17"
     },
