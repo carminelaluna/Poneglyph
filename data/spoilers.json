@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:58:48.457Z",
+  "generatedAt": "2026-12-18T05:27:51.742Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 26,
-    "named": 25,
+    "cards": 27,
+    "named": 26,
     "articles": 1
   },
-  "durationMs": 1709,
+  "durationMs": 1865,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 25,
+      "revealed": 26,
       "cards": [
         {
           "id": "EB06-001",
@@ -146,6 +146,13 @@
           "name": "Usopp's Pirate Crew",
           "image": null,
           "thumb": "EB06-042.webp",
+          "text": "Black Character C"
+        },
+        {
+          "id": "EB06-044",
+          "name": "Koby",
+          "image": null,
+          "thumb": "EB06-044.webp",
           "text": "Black Character C"
         },
         {
