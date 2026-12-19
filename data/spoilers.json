@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:53:14.055Z",
+  "generatedAt": "2026-12-19T11:54:42.089Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 28,
-    "named": 27,
+    "cards": 29,
+    "named": 28,
     "articles": 1
   },
-  "durationMs": 1893,
+  "durationMs": 8519,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 27,
+      "revealed": 28,
       "cards": [
         {
           "id": "EB06-001",
@@ -196,6 +196,13 @@
           "text": "Yellow Character SR 7 Cost / 8000 Power (Slash) East Blue / Seven Warlords of The Sea [On play] You may reveal 3 cards with a <Trigger> from your hand: Draw 3 Cards. <Trigger> K.O. up to one of your opponents characters with a cost of 7 or less and the {Slash} attribute or up to one character with a cost of 5 or less."
         },
         {
+          "id": "EB06-056",
+          "name": "Jiron",
+          "image": null,
+          "thumb": "EB06-056.webp",
+          "text": "Yellow Character C"
+        },
+        {
           "id": "EB06-058",
           "name": "SR Yellow Character",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-058.jpg",
@@ -251,7 +258,7 @@
       "set": "OP18",
       "code": "OP-18",
       "lastCoverage": "2026-08-23T08:49:21",
-      "name": "THE DOMINANCE OF GOD",
+      "name": "The Dominance of God",
       "cards": 119,
       "slug": "op-18"
     },
@@ -259,7 +266,7 @@
       "set": "EB05",
       "code": "EB-05",
       "lastCoverage": "2026-08-23T08:36:00",
-      "name": "ONE PIECE HEROINES EDITION vol.2",
+      "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
       "cards": 61,
       "slug": "eb-05"
     },
@@ -267,7 +274,7 @@
       "set": "OP17",
       "code": "OP-17",
       "lastCoverage": "2026-06-18T14:58:21",
-      "name": "THE WORLD’S STRONGEST WARRIORS",
+      "name": "The World's Strongest Warriors",
       "cards": 119,
       "slug": "op-17"
     },
