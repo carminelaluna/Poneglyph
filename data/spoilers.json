@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:54:42.089Z",
+  "generatedAt": "2026-12-21T05:44:21.222Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 29,
-    "named": 28,
+    "cards": 30,
+    "named": 29,
     "articles": 1
   },
-  "durationMs": 8519,
+  "durationMs": 7144,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 28,
+      "revealed": 29,
       "cards": [
         {
           "id": "EB06-001",
@@ -112,6 +112,13 @@
           "image": null,
           "thumb": "EB06-027.webp",
           "text": "Blue Character (?) 6 Cost / 8000 Power (Strike) Dressrosa / Revolutionary Army <Blocker> [On Play] If your Leader has the {Dressrosa} type, activate up to 1 {Dressrosa} type Event card with a cost of 4 or less from your hand."
+        },
+        {
+          "id": "EB06-028",
+          "name": "Mr.Store",
+          "image": null,
+          "thumb": "EB06-028.webp",
+          "text": "Blue Character C"
         },
         {
           "id": "EB06-033",
