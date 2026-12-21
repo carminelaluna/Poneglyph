@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:34:33.494Z",
+  "generatedAt": "2026-12-21T16:57:55.042Z",
   "source": {
     "id": "limitless",
     "label": "Limitless TCG",
@@ -29,7 +29,7 @@
   },
   "filters": {
     "minPlayers": 8,
-    "since": "2026-09-20"
+    "since": "2026-09-21"
   },
   "venues": {
     "simulator": 474,
@@ -46,5 +46,5 @@
     "regional": 30,
     "treasure": 12
   },
-  "durationMs": 1885
+  "durationMs": 1246
 }
