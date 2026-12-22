@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:46:16.504Z",
+  "generatedAt": "2026-12-22T15:55:04.896Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -12,7 +12,7 @@
     "named": 30,
     "articles": 1
   },
-  "durationMs": 7182,
+  "durationMs": 10745,
   "sets": [
     {
       "set": "EB06",
@@ -30,8 +30,7 @@
         {
           "id": "EB06-002",
           "name": "Sanji",
-          "image": null,
-          "thumb": "EB06-002.webp",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-002-720x1024.jpg",
           "text": "Red Character R 4 Cost / 1000 Power (Strike) East Blue / Straw Hat Crew Counter +2000 If you do not have a Character with 7000 base power or more, give this card in your hand -2 cost. [On Play] This Character gains [Rush] during this turn. Then, give up to 1 of your opponent's rested Characters −4000 power during this turn."
         },
         {
@@ -144,8 +143,7 @@
         {
           "id": "EB06-036",
           "name": "Scopper Gaban",
-          "image": null,
-          "thumb": "EB06-036.webp",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-036-719x1024.jpg",
           "text": "Purple Character R 7 Cost / 9000 Power (Slash) Elbaph / Former Roger Pirates [On Play] If you have any DON!! cards given, add up to 1 DON!! card as rested from your DON!! deck. Then, add up to 1 card from the top of your opponent’s Life cards to the owner’s hand. [When Attacking] Negate the effect of up to 1 of your opponent’s Characters with 6000 power or less during this turn."
         },
         {
@@ -178,8 +176,7 @@
         {
           "id": "EB06-047",
           "name": "Monkey.D.Luffy",
-          "image": null,
-          "thumb": "EB06-047.webp",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-047-678x1024.jpg",
           "text": "Black Character R 1 Cost / 0 Power (Strike) East Blue / Windmill Village Counter +2000 [Activate: Main] You may trash this Character: Play up to 1 [Monkey.D.Luffy] with 1000 power from your trash."
         },
         {
@@ -199,8 +196,7 @@
         {
           "id": "EB06-053",
           "name": "Gan.Fall & Pierre",
-          "image": null,
-          "thumb": "EB06-053.webp",
+          "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/eb06-053-664x1024.jpg",
           "text": "Yellow Character R 4 Cost / 6000 Power (Slash/Strike) Animals / Sky Island <Blocker> [On Play] You may trash 1 card from your hand: K.O. up to 1 of your opponent's Characters with a cost equal to or less than the number of your opponent's Life cards."
         },
         {
