@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:25:00.004Z",
+  "generatedAt": "2026-12-23T19:01:28.290Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 32,
-    "named": 31,
+    "cards": 34,
+    "named": 33,
     "articles": 1
   },
-  "durationMs": 2026,
+  "durationMs": 1854,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 31,
+      "revealed": 33,
       "cards": [
         {
           "id": "EB06-001",
@@ -57,6 +57,13 @@
           "name": "SR Red Character",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-009.jpg",
           "text": "Red Character SR 2 Cost / 1000 Power (Slash) East Blue / Straw Hat Crew Counter +1000 [Once Per Turn] If your Character would be removed from the field by your opponent's effect, you may trash 2 card from your hand instead. [On Play] You may trash 2 Character cards with 2000 power or less from your hand: If your Leader has the {Straw Hat Crew} type, draw 4 cards."
+        },
+        {
+          "id": "EB06-011",
+          "name": "You’re putting your life on the line by pointing that at me",
+          "image": null,
+          "thumb": "EB06-011.webp",
+          "text": "Red Event (?) 6 Cost East Blue / Red-Haired Pirates [Main] If your Leader has the {Red-Haired Pirates} type, give up to 2 of your opponent's Characters −5000 power during this turn. Then, trash up to 1 of your opponent's Characters with 2000 power or less. [Trigger] Draw 2 cards and trash 1 card from your hand."
         },
         {
           "id": "EB06-013",
@@ -224,6 +231,13 @@
           "name": "SR Yellow Character",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-058.jpg",
           "text": "Yellow Character SR 9 Cost / 11000 Power (Special East Blue / Revolutionary Army <Rush: Character> [On play] If your leader is {Monkey D. Luffy} or has the {Revolutionary Army} type, give up to 3 rested DON!! to your leader, then trash up to 1 card from the top of your opponent's life cards."
+        },
+        {
+          "id": "EB06-062",
+          "name": "Grand Line, Here We Come!!",
+          "image": null,
+          "thumb": "EB06-062.webp",
+          "text": "Yellow Event (?) C 1 Cost East Blue / Straw Hat Crew [Main] Look at 5 cards from the top of your deck, reveal up to 1 card with a cost of 6 or more, and add it to your hand. Then, place the rest at the bottom of your deck in any order. [Trigger] Activate this card’s [Main] effect."
         }
       ],
       "articles": [
