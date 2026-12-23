@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:58:52.783Z",
+  "generatedAt": "2026-12-23T23:46:03.521Z",
   "source": {
     "id": "limitless",
     "label": "Limitless TCG",
@@ -7,38 +7,38 @@
     "docs": "https://docs.limitlesstcg.com/developer.html"
   },
   "counts": {
-    "tournaments": 1109,
-    "decks": 61945,
+    "tournaments": 1110,
+    "decks": 62021,
     "archetypes": 151,
-    "cardsPlayed": 2486
+    "cardsPlayed": 2489
   },
   "thisRun": {
     "tournaments": 1,
-    "decks": 0,
-    "empty": 1,
+    "decks": 76,
+    "empty": 0,
     "wrongSize": 0,
     "illegalCounts": 0,
     "unresolvedCards": 0,
     "unresolvedLeaders": 0,
-    "requests": 5
+    "requests": 6
   },
   "coverage": {
-    "tournamentsRead": 2497,
+    "tournamentsRead": 2498,
     "oldest": "2023-03-23T23:15:00.000Z",
-    "newest": "2026-12-22T19:00:00.000Z"
+    "newest": "2026-12-23T19:00:00.000Z"
   },
   "filters": {
     "minPlayers": 8,
     "since": "2026-09-23"
   },
   "venues": {
-    "simulator": 476,
+    "simulator": 477,
     "offline": 239,
     "webcam": 385,
     "online": 9
   },
   "tiers": {
-    "local": 1026,
+    "local": 1027,
     "finals": 10,
     "championship": 4,
     "qualifier": 12,
@@ -46,5 +46,5 @@
     "regional": 30,
     "treasure": 12
   },
-  "durationMs": 1172
+  "durationMs": 1800
 }

@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:23:42.411Z",
+  "generatedAt": "2026-12-23T23:46:11.174Z",
   "releases": [
     {
       "code": "ST-38",
       "from": "2026-12-20",
-      "kind": "Starter deck"
-    },
-    {
-      "code": "ST-37",
-      "from": "2026-12-19",
       "kind": "Starter deck"
     },
     {
@@ -291,16 +286,16 @@
     {
       "id": "EN",
       "label": "English",
-      "decks": 68125,
-      "recent": 3298,
-      "archived": 64827,
-      "fieldDecks": 61945,
+      "decks": 68201,
+      "recent": 3310,
+      "archived": 64891,
+      "fieldDecks": 62021,
       "sampling": "mixed",
       "window": {
         "from": "2022-10-29",
-        "to": "2026-12-22"
+        "to": "2026-12-23"
       },
-      "eras": 48,
+      "eras": 47,
       "sources": [
         "Limitless",
         "One Piece Top Decks"
