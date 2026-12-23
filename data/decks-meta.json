@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:53:42.843Z",
+  "generatedAt": "2026-12-23T14:58:52.783Z",
   "source": {
     "id": "limitless",
     "label": "Limitless TCG",
@@ -14,22 +14,22 @@
   },
   "thisRun": {
     "tournaments": 1,
-    "decks": 75,
-    "empty": 0,
+    "decks": 0,
+    "empty": 1,
     "wrongSize": 0,
     "illegalCounts": 0,
     "unresolvedCards": 0,
     "unresolvedLeaders": 0,
-    "requests": 6
+    "requests": 5
   },
   "coverage": {
-    "tournamentsRead": 2496,
+    "tournamentsRead": 2497,
     "oldest": "2023-03-23T23:15:00.000Z",
     "newest": "2026-12-22T19:00:00.000Z"
   },
   "filters": {
     "minPlayers": 8,
-    "since": "2026-09-22"
+    "since": "2026-09-23"
   },
   "venues": {
     "simulator": 476,
@@ -46,5 +46,5 @@
     "regional": 30,
     "treasure": 12
   },
-  "durationMs": 2075
+  "durationMs": 1172
 }
