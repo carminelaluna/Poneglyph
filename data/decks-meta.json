@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:56:27.673Z",
+  "generatedAt": "2026-12-24T23:37:01.577Z",
   "source": {
     "id": "limitless",
     "label": "Limitless TCG",
@@ -46,5 +46,5 @@
     "regional": 30,
     "treasure": 12
   },
-  "durationMs": 1527
+  "durationMs": 1604
 }
