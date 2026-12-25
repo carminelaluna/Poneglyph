@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:42:18.054Z",
+  "generatedAt": "2026-12-25T13:35:14.428Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 34,
-    "named": 33,
+    "cards": 35,
+    "named": 34,
     "articles": 1
   },
-  "durationMs": 2033,
+  "durationMs": 8369,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 33,
+      "revealed": 34,
       "cards": [
         {
           "id": "EB06-001",
@@ -38,6 +38,13 @@
           "name": "Shanks",
           "image": "https://onepiecetopdecks.com/wp-content/uploads/2026/11/EB06-003.jpg",
           "text": "Red Character SR 7 Cost / 8000 Power (Slash) East Blue / Red-Haired Pirates [On Play] If your Leader has the {Red-Haired Pirates} type, play up to 1 Character card with the {Red-Haired Pirates} and 7000 power from your hand. [On Your Opponent's Attack] You may trash 2 card from your hand: The base power of your Leader becomes 7000 during this turn."
+        },
+        {
+          "id": "EB06-004",
+          "name": "Higuma",
+          "image": null,
+          "thumb": "EB06-004.webp",
+          "text": "Red Character R"
         },
         {
           "id": "EB06-007",
