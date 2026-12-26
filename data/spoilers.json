@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:35:14.428Z",
+  "generatedAt": "2026-12-26T05:57:14.145Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 35,
-    "named": 34,
+    "cards": 36,
+    "named": 35,
     "articles": 1
   },
-  "durationMs": 8369,
+  "durationMs": 2032,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 34,
+      "revealed": 35,
       "cards": [
         {
           "id": "EB06-001",
@@ -118,6 +118,13 @@
           "image": null,
           "thumb": "EB06-025.webp",
           "text": "Blue Character C"
+        },
+        {
+          "id": "EB06-026",
+          "name": "Lucy",
+          "image": null,
+          "thumb": "EB06-026.webp",
+          "text": "Blue Character R"
         },
         {
           "id": "EB06-027",
