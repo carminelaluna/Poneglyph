@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:57:14.145Z",
+  "generatedAt": "2026-12-27T05:49:51.044Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 36,
-    "named": 35,
+    "cards": 37,
+    "named": 36,
     "articles": 1
   },
-  "durationMs": 2032,
+  "durationMs": 2012,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 35,
+      "revealed": 36,
       "cards": [
         {
           "id": "EB06-001",
@@ -139,6 +139,13 @@
           "image": null,
           "thumb": "EB06-028.webp",
           "text": "Blue Character C"
+        },
+        {
+          "id": "EB06-031",
+          "name": "Issho",
+          "image": null,
+          "thumb": "EB06-031.webp",
+          "text": "Purple Character R"
         },
         {
           "id": "EB06-033",
