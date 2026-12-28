@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:58:44.635Z",
+  "generatedAt": "2026-12-28T13:41:33.555Z",
   "releases": [
     {
       "code": "ST-38",
@@ -286,8 +286,8 @@
     {
       "id": "EN",
       "label": "English",
-      "decks": 68201,
-      "recent": 3310,
+      "decks": 68206,
+      "recent": 3315,
       "archived": 64891,
       "fieldDecks": 62021,
       "sampling": "mixed",
@@ -304,14 +304,14 @@
     {
       "id": "JP",
       "label": "Japanese",
-      "decks": 6499,
-      "recent": 465,
-      "archived": 6034,
+      "decks": 6505,
+      "recent": 448,
+      "archived": 6057,
       "fieldDecks": 0,
       "sampling": "winners",
       "window": {
         "from": "2022-07-09",
-        "to": "2026-12-20"
+        "to": "2026-12-26"
       },
       "eras": 48,
       "sources": [
