@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:47:03.158Z",
+  "generatedAt": "2026-12-29T02:58:55.855Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 38,
-    "named": 37,
+    "cards": 39,
+    "named": 38,
     "articles": 1
   },
-  "durationMs": 1999,
+  "durationMs": 1506,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 37,
+      "revealed": 38,
       "cards": [
         {
           "id": "EB06-001",
@@ -253,6 +253,13 @@
           "image": null,
           "thumb": "EB06-056.webp",
           "text": "Yellow Character C"
+        },
+        {
+          "id": "EB06-057",
+          "name": "Perona",
+          "image": null,
+          "thumb": "EB06-057.webp",
+          "text": "Yellow Character R"
         },
         {
           "id": "EB06-058",
