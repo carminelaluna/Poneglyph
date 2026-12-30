@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:05:43.589Z",
+  "generatedAt": "2026-12-30T00:50:21.843Z",
   "releases": [
     {
       "code": "ST-38",
@@ -291,14 +291,14 @@
     {
       "id": "EN",
       "label": "English",
-      "decks": 68293,
-      "recent": 3162,
-      "archived": 65131,
-      "fieldDecks": 62108,
+      "decks": 68374,
+      "recent": 3112,
+      "archived": 65262,
+      "fieldDecks": 62189,
       "sampling": "mixed",
       "window": {
         "from": "2022-10-29",
-        "to": "2026-12-28"
+        "to": "2026-12-29"
       },
       "eras": 48,
       "sources": [
