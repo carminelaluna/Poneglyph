@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:58:55.855Z",
+  "generatedAt": "2026-12-30T02:43:16.933Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 39,
-    "named": 38,
+    "cards": 40,
+    "named": 39,
     "articles": 1
   },
-  "durationMs": 1506,
+  "durationMs": 1654,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 38,
+      "revealed": 39,
       "cards": [
         {
           "id": "EB06-001",
@@ -44,6 +44,13 @@
           "name": "Higuma",
           "image": null,
           "thumb": "EB06-004.webp",
+          "text": "Red Character R"
+        },
+        {
+          "id": "EB06-005",
+          "name": "Portgas D. Ace",
+          "image": null,
+          "thumb": "EB06-005.webp",
           "text": "Red Character R"
         },
         {
