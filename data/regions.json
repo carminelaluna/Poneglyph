@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:50:21.843Z",
+  "generatedAt": "2026-12-30T12:16:50.965Z",
   "releases": [
     {
       "code": "ST-38",
@@ -309,14 +309,14 @@
     {
       "id": "JP",
       "label": "Japanese",
-      "decks": 6505,
-      "recent": 448,
-      "archived": 6057,
+      "decks": 6513,
+      "recent": 449,
+      "archived": 6064,
       "fieldDecks": 0,
       "sampling": "winners",
       "window": {
         "from": "2022-07-09",
-        "to": "2026-12-26"
+        "to": "2026-12-28"
       },
       "eras": 48,
       "sources": [
