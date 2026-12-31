@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:43:16.933Z",
+  "generatedAt": "2026-12-31T09:29:30.293Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 40,
-    "named": 39,
+    "cards": 41,
+    "named": 40,
     "articles": 1
   },
-  "durationMs": 1654,
+  "durationMs": 8053,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 39,
+      "revealed": 40,
       "cards": [
         {
           "id": "EB06-001",
@@ -85,6 +85,13 @@
           "image": null,
           "thumb": "EB06-013.webp",
           "text": "Green Character (?) 9 Cost / 10000 Power (Special) [On Play] If your Leader has the {ODYSSEY} type, K.O. up to 1 of your opponent's rested Characters with a cost of 5 or less. Then, up to 1 of your opponent's Characters will not become active in your opponent's next Refresh Phase."
+        },
+        {
+          "id": "EB06-014",
+          "name": "Gaimon",
+          "image": null,
+          "thumb": "EB06-014.webp",
+          "text": "Green Character R"
         },
         {
           "id": "EB06-016",
