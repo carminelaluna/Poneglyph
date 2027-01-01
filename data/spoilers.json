@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:29:30.293Z",
+  "generatedAt": "2027-01-01T19:45:22.069Z",
   "source": {
     "id": "topdecks-leaks",
     "label": "One Piece Top Decks",
@@ -8,18 +8,18 @@
   },
   "counts": {
     "sets": 2,
-    "cards": 41,
-    "named": 40,
+    "cards": 42,
+    "named": 41,
     "articles": 1
   },
-  "durationMs": 8053,
+  "durationMs": 8712,
   "sets": [
     {
       "set": "EB06",
       "code": "EB-06",
       "release": null,
       "kind": "Extra booster",
-      "revealed": 40,
+      "revealed": 41,
       "cards": [
         {
           "id": "EB06-001",
@@ -194,6 +194,13 @@
           "image": null,
           "thumb": "EB06-037.webp",
           "text": "Purple Character SR 4 Cost / 5000 Power (Special) East Blue / Navy Counter +1000 [Once Per Turn] If your Character would be K.O.'d by your opponent's effect, you may DON!! −1 instead. [On Play] You may trash 1 {Navy} type card from your hand: Draw 2 cards and add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        {
+          "id": "EB06-038",
+          "name": "Tashigi",
+          "image": null,
+          "thumb": "EB06-038.webp",
+          "text": "Purple Character R"
         },
         {
           "id": "EB06-042",
